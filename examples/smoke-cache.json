@@ -1,0 +1,753 @@
+{
+  "version": 1,
+  "source": "constructed-axes-cli-smoke",
+  "spaces": [
+    {
+      "id": "axis-demo-axis-a",
+      "family": "axis-a",
+      "dimension": 2,
+      "documents": [
+        {
+          "id": "train0",
+          "kb": "train",
+          "vector": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "train1",
+          "kb": "train",
+          "vector": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "dev0",
+          "kb": "dev",
+          "vector": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "dev1",
+          "kb": "dev",
+          "vector": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "test0",
+          "kb": "test",
+          "vector": [
+            1,
+            0
+          ]
+        },
+        {
+          "id": "test1",
+          "kb": "test",
+          "vector": [
+            0,
+            1
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "train-query-0",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train0",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train0"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "train-query-1",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train1",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train1"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-0",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev0",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev0"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-1",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev1",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev1"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-0",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test0",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test0"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-1",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test1",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test1"
+          ],
+          "query": [
+            1,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axis-demo-axis-b",
+      "family": "axis-b",
+      "dimension": 3,
+      "documents": [
+        {
+          "id": "train0",
+          "kb": "train",
+          "vector": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "train1",
+          "kb": "train",
+          "vector": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "dev0",
+          "kb": "dev",
+          "vector": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "dev1",
+          "kb": "dev",
+          "vector": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "test0",
+          "kb": "test",
+          "vector": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "test1",
+          "kb": "test",
+          "vector": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "train-query-0",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train0",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train0"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "train-query-1",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train1",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train1"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-0",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev0",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev0"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-1",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev1",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev1"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-0",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test0",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test0"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-1",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test1",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test1"
+          ],
+          "query": [
+            1,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axis-demo-axis-c",
+      "family": "axis-c",
+      "dimension": 5,
+      "documents": [
+        {
+          "id": "train0",
+          "kb": "train",
+          "vector": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "train1",
+          "kb": "train",
+          "vector": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "dev0",
+          "kb": "dev",
+          "vector": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "dev1",
+          "kb": "dev",
+          "vector": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "test0",
+          "kb": "test",
+          "vector": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "test1",
+          "kb": "test",
+          "vector": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "id": "train-query-0",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train0",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train0"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "train-query-1",
+          "kb": "train",
+          "split": "train",
+          "topic": "train",
+          "conversation": "train1",
+          "pair": "train-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "train1"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-0",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev0",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev0"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dev-query-1",
+          "kb": "dev",
+          "split": "dev",
+          "topic": "dev",
+          "conversation": "dev1",
+          "pair": "dev-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "dev1"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-0",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test0",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test0"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "test-query-1",
+          "kb": "test",
+          "split": "test",
+          "topic": "test",
+          "conversation": "test1",
+          "pair": "test-pair",
+          "slices": [
+            "constructed"
+          ],
+          "positive_ids": [
+            "test1"
+          ],
+          "query": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "turns": [
+            {
+              "order": 1,
+              "role": "user",
+              "vector": [
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

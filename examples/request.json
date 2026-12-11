@@ -1,0 +1,9 @@
+{
+  "space": {"id": "illustrative-cosine-v1", "dimension": 3},
+  "target": {"id": "illustrative-cosine-v1", "dimension": 3},
+  "query": [0.1, 0.25, 0.9],
+  "history": [
+    {"order": 1, "role": "user", "space": {"id": "illustrative-cosine-v1", "dimension": 3}, "embedding": [0.98, 0.1, 0.0]},
+    {"order": 2, "role": "user", "corrects": 1, "space": {"id": "illustrative-cosine-v1", "dimension": 3}, "embedding": [0.1, 0.95, 0.2]}
+  ]
+}

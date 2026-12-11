@@ -1,0 +1,1074 @@
+{
+ "arms": {
+  "v20_contextual": {
+   "all": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.0179,
+      "gains": 72,
+      "losses": 27,
+      "mean": 0.219968,
+      "paired_ci95": [
+       0.0099,
+       0.025631
+      ]
+     },
+     "mrr10": {
+      "delta": 0.01902,
+      "gains": 371,
+      "losses": 178,
+      "mean": 0.318847,
+      "paired_ci95": [
+       0.013288,
+       0.025042
+      ]
+     },
+     "mrr3": {
+      "delta": 0.015845,
+      "gains": 161,
+      "losses": 89,
+      "mean": 0.285269,
+      "paired_ci95": [
+       0.009719,
+       0.022288
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.014864,
+      "gains": 161,
+      "losses": 89,
+      "mean": 0.306979,
+      "paired_ci95": [
+       0.008813,
+       0.021225
+      ]
+     },
+     "recall10": {
+      "delta": 0.024662,
+      "gains": 88,
+      "losses": 26,
+      "mean": 0.556484,
+      "paired_ci95": [
+       0.015524,
+       0.033468
+      ]
+     },
+     "recall100": {
+      "delta": 0.02148,
+      "gains": 71,
+      "losses": 17,
+      "mean": 0.80708,
+      "paired_ci95": [
+       0.014703,
+       0.028423
+      ]
+     }
+    },
+    "turns": 2514
+   },
+   "first_turn": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02439,
+      "gains": 5,
+      "losses": 0,
+      "mean": 0.263415,
+      "paired_ci95": [
+       0.004878,
+       0.04878
+      ]
+     },
+     "mrr10": {
+      "delta": 0.01836,
+      "gains": 23,
+      "losses": 7,
+      "mean": 0.361243,
+      "paired_ci95": [
+       0.006881,
+       0.031251
+      ]
+     },
+     "mrr3": {
+      "delta": 0.018699,
+      "gains": 10,
+      "losses": 2,
+      "mean": 0.334146,
+      "paired_ci95": [
+       0.006504,
+       0.032541
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.017596,
+      "gains": 10,
+      "losses": 2,
+      "mean": 0.358476,
+      "paired_ci95": [
+       0.004878,
+       0.032115
+      ]
+     },
+     "recall10": {
+      "delta": 0.009756,
+      "gains": 4,
+      "losses": 2,
+      "mean": 0.585366,
+      "paired_ci95": [
+       -0.014634,
+       0.034146
+      ]
+     },
+     "recall100": {
+      "delta": -0.009756,
+      "gains": 0,
+      "losses": 2,
+      "mean": 0.858537,
+      "paired_ci95": [
+       -0.02439,
+       0.0
+      ]
+     }
+    },
+    "turns": 205
+   },
+   "old_topic_return": {
+    "conversations": 89,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02381,
+      "gains": 4,
+      "losses": 1,
+      "mean": 0.18254,
+      "paired_ci95": [
+       -0.008333,
+       0.059332
+      ]
+     },
+     "mrr10": {
+      "delta": 0.026962,
+      "gains": 20,
+      "losses": 10,
+      "mean": 0.278036,
+      "paired_ci95": [
+       0.004269,
+       0.0498
+      ]
+     },
+     "mrr3": {
+      "delta": 0.027778,
+      "gains": 11,
+      "losses": 5,
+      "mean": 0.243386,
+      "paired_ci95": [
+       0.0,
+       0.055971
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.028817,
+      "gains": 11,
+      "losses": 5,
+      "mean": 0.26436,
+      "paired_ci95": [
+       -5e-06,
+       0.059632
+      ]
+     },
+     "recall10": {
+      "delta": 0.015873,
+      "gains": 3,
+      "losses": 1,
+      "mean": 0.52381,
+      "paired_ci95": [
+       -0.015154,
+       0.047253
+      ]
+     },
+     "recall100": {
+      "delta": 0.055556,
+      "gains": 7,
+      "losses": 0,
+      "mean": 0.793651,
+      "paired_ci95": [
+       0.021942,
+       0.099174
+      ]
+     }
+    },
+    "turns": 126
+   },
+   "topic_switch": {
+    "conversations": 200,
+    "metrics": {
+     "hits1": {
+      "delta": 0.025298,
+      "gains": 24,
+      "losses": 7,
+      "mean": 0.199405,
+      "paired_ci95": [
+       0.009173,
+       0.041243
+      ]
+     },
+     "mrr10": {
+      "delta": 0.02552,
+      "gains": 111,
+      "losses": 50,
+      "mean": 0.303148,
+      "paired_ci95": [
+       0.015247,
+       0.03637
+      ]
+     },
+     "mrr3": {
+      "delta": 0.020337,
+      "gains": 52,
+      "losses": 26,
+      "mean": 0.267857,
+      "paired_ci95": [
+       0.007993,
+       0.032741
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.017148,
+      "gains": 52,
+      "losses": 26,
+      "mean": 0.28968,
+      "paired_ci95": [
+       0.00473,
+       0.029944
+      ]
+     },
+     "recall10": {
+      "delta": 0.020833,
+      "gains": 19,
+      "losses": 5,
+      "mean": 0.543155,
+      "paired_ci95": [
+       0.007463,
+       0.035563
+      ]
+     },
+     "recall100": {
+      "delta": 0.034226,
+      "gains": 27,
+      "losses": 4,
+      "mean": 0.778274,
+      "paired_ci95": [
+       0.019632,
+       0.049857
+      ]
+     }
+    },
+    "turns": 672
+   }
+  },
+  "v20_final_only": {
+   "all": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": -0.171042,
+      "gains": 12,
+      "losses": 442,
+      "mean": 0.031026,
+      "paired_ci95": [
+       -0.187793,
+       -0.155828
+      ]
+     },
+     "mrr10": {
+      "delta": -0.255044,
+      "gains": 53,
+      "losses": 1188,
+      "mean": 0.044783,
+      "paired_ci95": [
+       -0.272501,
+       -0.238383
+      ]
+     },
+     "mrr3": {
+      "delta": -0.229647,
+      "gains": 28,
+      "losses": 794,
+      "mean": 0.039777,
+      "paired_ci95": [
+       -0.246773,
+       -0.212912
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.249383,
+      "gains": 28,
+      "losses": 794,
+      "mean": 0.042732,
+      "paired_ci95": [
+       -0.26737,
+       -0.231934
+      ]
+     },
+     "recall10": {
+      "delta": -0.45187,
+      "gains": 16,
+      "losses": 1152,
+      "mean": 0.079952,
+      "paired_ci95": [
+       -0.475099,
+       -0.428735
+      ]
+     },
+     "recall100": {
+      "delta": -0.63922,
+      "gains": 6,
+      "losses": 1613,
+      "mean": 0.14638,
+      "paired_ci95": [
+       -0.659969,
+       -0.617093
+      ]
+     }
+    },
+    "turns": 2514
+   },
+   "first_turn": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02439,
+      "gains": 5,
+      "losses": 0,
+      "mean": 0.263415,
+      "paired_ci95": [
+       0.004878,
+       0.04878
+      ]
+     },
+     "mrr10": {
+      "delta": 0.01836,
+      "gains": 23,
+      "losses": 7,
+      "mean": 0.361243,
+      "paired_ci95": [
+       0.006881,
+       0.031251
+      ]
+     },
+     "mrr3": {
+      "delta": 0.018699,
+      "gains": 10,
+      "losses": 2,
+      "mean": 0.334146,
+      "paired_ci95": [
+       0.006504,
+       0.032541
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.017596,
+      "gains": 10,
+      "losses": 2,
+      "mean": 0.358476,
+      "paired_ci95": [
+       0.004878,
+       0.032115
+      ]
+     },
+     "recall10": {
+      "delta": 0.009756,
+      "gains": 4,
+      "losses": 2,
+      "mean": 0.585366,
+      "paired_ci95": [
+       -0.014634,
+       0.034146
+      ]
+     },
+     "recall100": {
+      "delta": -0.009756,
+      "gains": 0,
+      "losses": 2,
+      "mean": 0.858537,
+      "paired_ci95": [
+       -0.02439,
+       0.0
+      ]
+     }
+    },
+    "turns": 205
+   },
+   "old_topic_return": {
+    "conversations": 89,
+    "metrics": {
+     "hits1": {
+      "delta": -0.134921,
+      "gains": 1,
+      "losses": 18,
+      "mean": 0.02381,
+      "paired_ci95": [
+       -0.193555,
+       -0.076923
+      ]
+     },
+     "mrr10": {
+      "delta": -0.215867,
+      "gains": 4,
+      "losses": 58,
+      "mean": 0.035207,
+      "paired_ci95": [
+       -0.277065,
+       -0.153787
+      ]
+     },
+     "mrr3": {
+      "delta": -0.183862,
+      "gains": 3,
+      "losses": 34,
+      "mean": 0.031746,
+      "paired_ci95": [
+       -0.246048,
+       -0.120596
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.201718,
+      "gains": 3,
+      "losses": 34,
+      "mean": 0.033824,
+      "paired_ci95": [
+       -0.268538,
+       -0.134227
+      ]
+     },
+     "recall10": {
+      "delta": -0.444444,
+      "gains": 0,
+      "losses": 56,
+      "mean": 0.063492,
+      "paired_ci95": [
+       -0.532258,
+       -0.353979
+      ]
+     },
+     "recall100": {
+      "delta": -0.579365,
+      "gains": 1,
+      "losses": 74,
+      "mean": 0.15873,
+      "paired_ci95": [
+       -0.674603,
+       -0.487805
+      ]
+     }
+    },
+    "turns": 126
+   },
+   "topic_switch": {
+    "conversations": 200,
+    "metrics": {
+     "hits1": {
+      "delta": -0.153274,
+      "gains": 6,
+      "losses": 109,
+      "mean": 0.020833,
+      "paired_ci95": [
+       -0.182097,
+       -0.125382
+      ]
+     },
+     "mrr10": {
+      "delta": -0.247652,
+      "gains": 18,
+      "losses": 330,
+      "mean": 0.029977,
+      "paired_ci95": [
+       -0.279038,
+       -0.217521
+      ]
+     },
+     "mrr3": {
+      "delta": -0.22123,
+      "gains": 12,
+      "losses": 220,
+      "mean": 0.02629,
+      "paired_ci95": [
+       -0.252929,
+       -0.190956
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.244577,
+      "gains": 12,
+      "losses": 220,
+      "mean": 0.027955,
+      "paired_ci95": [
+       -0.27824,
+       -0.212194
+      ]
+     },
+     "recall10": {
+      "delta": -0.46875,
+      "gains": 6,
+      "losses": 321,
+      "mean": 0.053571,
+      "paired_ci95": [
+       -0.510763,
+       -0.425263
+      ]
+     },
+     "recall100": {
+      "delta": -0.63244,
+      "gains": 4,
+      "losses": 429,
+      "mean": 0.111607,
+      "paired_ci95": [
+       -0.675484,
+       -0.590838
+      ]
+     }
+    },
+    "turns": 672
+   }
+  },
+  "v20int8_contextual": {
+   "all": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.016706,
+      "gains": 73,
+      "losses": 31,
+      "mean": 0.218775,
+      "paired_ci95": [
+       0.009311,
+       0.024304
+      ]
+     },
+     "mrr10": {
+      "delta": 0.01659,
+      "gains": 376,
+      "losses": 233,
+      "mean": 0.316417,
+      "paired_ci95": [
+       0.011299,
+       0.021821
+      ]
+     },
+     "mrr3": {
+      "delta": 0.014452,
+      "gains": 178,
+      "losses": 108,
+      "mean": 0.283877,
+      "paired_ci95": [
+       0.008513,
+       0.020191
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.013799,
+      "gains": 178,
+      "losses": 108,
+      "mean": 0.305913,
+      "paired_ci95": [
+       0.007451,
+       0.020086
+      ]
+     },
+     "recall10": {
+      "delta": 0.023071,
+      "gains": 97,
+      "losses": 39,
+      "mean": 0.554893,
+      "paired_ci95": [
+       0.012911,
+       0.032298
+      ]
+     },
+     "recall100": {
+      "delta": 0.008353,
+      "gains": 62,
+      "losses": 41,
+      "mean": 0.793954,
+      "paired_ci95": [
+       0.0,
+       0.016708
+      ]
+     }
+    },
+    "turns": 2514
+   },
+   "first_turn": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02439,
+      "gains": 6,
+      "losses": 1,
+      "mean": 0.263415,
+      "paired_ci95": [
+       0.0,
+       0.04878
+      ]
+     },
+     "mrr10": {
+      "delta": 0.018571,
+      "gains": 26,
+      "losses": 12,
+      "mean": 0.361454,
+      "paired_ci95": [
+       0.005034,
+       0.034137
+      ]
+     },
+     "mrr3": {
+      "delta": 0.020325,
+      "gains": 14,
+      "losses": 4,
+      "mean": 0.335772,
+      "paired_ci95": [
+       0.004878,
+       0.037398
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.018874,
+      "gains": 14,
+      "losses": 4,
+      "mean": 0.359754,
+      "paired_ci95": [
+       0.003716,
+       0.035424
+      ]
+     },
+     "recall10": {
+      "delta": 0.009756,
+      "gains": 5,
+      "losses": 3,
+      "mean": 0.585366,
+      "paired_ci95": [
+       -0.014634,
+       0.039024
+      ]
+     },
+     "recall100": {
+      "delta": -0.009756,
+      "gains": 0,
+      "losses": 2,
+      "mean": 0.858537,
+      "paired_ci95": [
+       -0.02439,
+       0.0
+      ]
+     }
+    },
+    "turns": 205
+   },
+   "old_topic_return": {
+    "conversations": 89,
+    "metrics": {
+     "hits1": {
+      "delta": 0.015873,
+      "gains": 4,
+      "losses": 2,
+      "mean": 0.174603,
+      "paired_ci95": [
+       -0.023627,
+       0.055556
+      ]
+     },
+     "mrr10": {
+      "delta": 0.016459,
+      "gains": 19,
+      "losses": 16,
+      "mean": 0.267533,
+      "paired_ci95": [
+       -0.009733,
+       0.044437
+      ]
+     },
+     "mrr3": {
+      "delta": 0.017196,
+      "gains": 9,
+      "losses": 7,
+      "mean": 0.232804,
+      "paired_ci95": [
+       -0.014708,
+       0.050139
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.016912,
+      "gains": 9,
+      "losses": 7,
+      "mean": 0.252455,
+      "paired_ci95": [
+       -0.016395,
+       0.050895
+      ]
+     },
+     "recall10": {
+      "delta": 0.007937,
+      "gains": 4,
+      "losses": 3,
+      "mean": 0.515873,
+      "paired_ci95": [
+       -0.032006,
+       0.050011
+      ]
+     },
+     "recall100": {
+      "delta": 0.047619,
+      "gains": 7,
+      "losses": 1,
+      "mean": 0.785714,
+      "paired_ci95": [
+       0.008063,
+       0.092308
+      ]
+     }
+    },
+    "turns": 126
+   },
+   "topic_switch": {
+    "conversations": 200,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02381,
+      "gains": 24,
+      "losses": 8,
+      "mean": 0.197917,
+      "paired_ci95": [
+       0.009089,
+       0.039075
+      ]
+     },
+     "mrr10": {
+      "delta": 0.02101,
+      "gains": 107,
+      "losses": 66,
+      "mean": 0.298639,
+      "paired_ci95": [
+       0.01072,
+       0.03218
+      ]
+     },
+     "mrr3": {
+      "delta": 0.015377,
+      "gains": 51,
+      "losses": 34,
+      "mean": 0.262897,
+      "paired_ci95": [
+       0.002998,
+       0.027971
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.012224,
+      "gains": 51,
+      "losses": 34,
+      "mean": 0.284756,
+      "paired_ci95": [
+       -0.000644,
+       0.025561
+      ]
+     },
+     "recall10": {
+      "delta": 0.02381,
+      "gains": 25,
+      "losses": 9,
+      "mean": 0.546131,
+      "paired_ci95": [
+       0.007811,
+       0.04041
+      ]
+     },
+     "recall100": {
+      "delta": 0.014881,
+      "gains": 21,
+      "losses": 11,
+      "mean": 0.758929,
+      "paired_ci95": [
+       -0.001486,
+       0.031819
+      ]
+     }
+    },
+    "turns": 672
+   }
+  },
+  "v20int8_final_only": {
+   "all": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": -0.171042,
+      "gains": 13,
+      "losses": 443,
+      "mean": 0.031026,
+      "paired_ci95": [
+       -0.18795,
+       -0.155827
+      ]
+     },
+     "mrr10": {
+      "delta": -0.255463,
+      "gains": 51,
+      "losses": 1195,
+      "mean": 0.044364,
+      "paired_ci95": [
+       -0.27292,
+       -0.238909
+      ]
+     },
+     "mrr3": {
+      "delta": -0.229448,
+      "gains": 32,
+      "losses": 796,
+      "mean": 0.039976,
+      "paired_ci95": [
+       -0.246689,
+       -0.212871
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.249132,
+      "gains": 32,
+      "losses": 796,
+      "mean": 0.042983,
+      "paired_ci95": [
+       -0.267032,
+       -0.231709
+      ]
+     },
+     "recall10": {
+      "delta": -0.454256,
+      "gains": 14,
+      "losses": 1156,
+      "mean": 0.077566,
+      "paired_ci95": [
+       -0.477138,
+       -0.431952
+      ]
+     },
+     "recall100": {
+      "delta": -0.636834,
+      "gains": 7,
+      "losses": 1608,
+      "mean": 0.148767,
+      "paired_ci95": [
+       -0.657335,
+       -0.615045
+      ]
+     }
+    },
+    "turns": 2514
+   },
+   "first_turn": {
+    "conversations": 205,
+    "metrics": {
+     "hits1": {
+      "delta": 0.02439,
+      "gains": 6,
+      "losses": 1,
+      "mean": 0.263415,
+      "paired_ci95": [
+       0.0,
+       0.04878
+      ]
+     },
+     "mrr10": {
+      "delta": 0.018571,
+      "gains": 26,
+      "losses": 12,
+      "mean": 0.361454,
+      "paired_ci95": [
+       0.005034,
+       0.034137
+      ]
+     },
+     "mrr3": {
+      "delta": 0.020325,
+      "gains": 14,
+      "losses": 4,
+      "mean": 0.335772,
+      "paired_ci95": [
+       0.004878,
+       0.037398
+      ]
+     },
+     "ndcg3": {
+      "delta": 0.018874,
+      "gains": 14,
+      "losses": 4,
+      "mean": 0.359754,
+      "paired_ci95": [
+       0.003716,
+       0.035424
+      ]
+     },
+     "recall10": {
+      "delta": 0.009756,
+      "gains": 5,
+      "losses": 3,
+      "mean": 0.585366,
+      "paired_ci95": [
+       -0.014634,
+       0.039024
+      ]
+     },
+     "recall100": {
+      "delta": -0.009756,
+      "gains": 0,
+      "losses": 2,
+      "mean": 0.858537,
+      "paired_ci95": [
+       -0.02439,
+       0.0
+      ]
+     }
+    },
+    "turns": 205
+   },
+   "old_topic_return": {
+    "conversations": 89,
+    "metrics": {
+     "hits1": {
+      "delta": -0.134921,
+      "gains": 1,
+      "losses": 18,
+      "mean": 0.02381,
+      "paired_ci95": [
+       -0.193555,
+       -0.076923
+      ]
+     },
+     "mrr10": {
+      "delta": -0.216219,
+      "gains": 3,
+      "losses": 58,
+      "mean": 0.034854,
+      "paired_ci95": [
+       -0.277246,
+       -0.153944
+      ]
+     },
+     "mrr3": {
+      "delta": -0.183862,
+      "gains": 3,
+      "losses": 34,
+      "mean": 0.031746,
+      "paired_ci95": [
+       -0.246048,
+       -0.120596
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.201718,
+      "gains": 3,
+      "losses": 34,
+      "mean": 0.033824,
+      "paired_ci95": [
+       -0.268538,
+       -0.134227
+      ]
+     },
+     "recall10": {
+      "delta": -0.444444,
+      "gains": 0,
+      "losses": 56,
+      "mean": 0.063492,
+      "paired_ci95": [
+       -0.532258,
+       -0.353979
+      ]
+     },
+     "recall100": {
+      "delta": -0.579365,
+      "gains": 1,
+      "losses": 74,
+      "mean": 0.15873,
+      "paired_ci95": [
+       -0.674603,
+       -0.487805
+      ]
+     }
+    },
+    "turns": 126
+   },
+   "topic_switch": {
+    "conversations": 200,
+    "metrics": {
+     "hits1": {
+      "delta": -0.153274,
+      "gains": 6,
+      "losses": 109,
+      "mean": 0.020833,
+      "paired_ci95": [
+       -0.182097,
+       -0.125382
+      ]
+     },
+     "mrr10": {
+      "delta": -0.24807,
+      "gains": 16,
+      "losses": 331,
+      "mean": 0.029558,
+      "paired_ci95": [
+       -0.279115,
+       -0.218086
+      ]
+     },
+     "mrr3": {
+      "delta": -0.220982,
+      "gains": 12,
+      "losses": 220,
+      "mean": 0.026538,
+      "paired_ci95": [
+       -0.253244,
+       -0.190542
+      ]
+     },
+     "ndcg3": {
+      "delta": -0.244028,
+      "gains": 12,
+      "losses": 220,
+      "mean": 0.028504,
+      "paired_ci95": [
+       -0.277283,
+       -0.211956
+      ]
+     },
+     "recall10": {
+      "delta": -0.470238,
+      "gains": 5,
+      "losses": 321,
+      "mean": 0.052083,
+      "paired_ci95": [
+       -0.512197,
+       -0.427784
+      ]
+     },
+     "recall100": {
+      "delta": -0.627976,
+      "gains": 5,
+      "losses": 427,
+      "mean": 0.116071,
+      "paired_ci95": [
+       -0.671112,
+       -0.58631
+      ]
+     }
+    },
+    "turns": 672
+   }
+  }
+ },
+ "baseline": "v13_contextual from the released ranks.npz",
+ "bootstrap": "2000 conversation-clustered paired percentile draws, seed 10",
+ "conversations": 205,
+ "ranks_sha256": "c528774d10da0c9a48b13d1c78823a91b71547beaf75a4cd359dd4a811fca07a",
+ "split": "official development",
+ "turns": 2514
+}
