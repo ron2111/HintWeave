@@ -1,18 +1,18 @@
 {
   "model_id": "rohan21s/hintweave",
   "space_id": "rohan21s/hintweave",
-  "version": "v0.1.0",
-  "experiment": "V20",
+  "version": "v0.2.0",
+  "experiment": "V21",
   "seed": 13,
-  "builder_revision": "fa2c3734143826f8837fc2f24f6f52f5b7f9301c",
+  "builder_revision": "63462ead86efbb82dd15b18c1ca0af4ad4000e4a",
   "base_model": "sentence-transformers/all-MiniLM-L6-v2",
   "passage_encoder": "sentence-transformers/all-MiniLM-L6-v2",
   "passage_graph_sha256": "bbd7b466f6d58e646fdc2bd5fd67b2f5e93c0b687011bd4548c420f7bd46f0c5",
   "files": {
-    "model.safetensors": "ec33bd6b9dfffbb1d21b41a9b29948823da34a980132c722feeec7d6266c32ac",
+    "model.safetensors": "7c262f26fb54e955e80f7cc9eff602c7571c7394eac6087c657a87beef10352b",
     "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
-    "onnx/fp32/model.onnx": "21b7465d85160a1754af2703cd6401c0e2e64730c064120f544be0ab8cebc8a8",
-    "onnx/int8/model.onnx": "bb8088ecbe1e6a2a0fdb92bab18c9633d40d91e2c1d1580894a7c4637c097c6b"
+    "onnx/fp32/model.onnx": "127f7bf5b5116aa22b6277b291cd15a7cf9da7f86308ee204f1501dd3b655a2e",
+    "onnx/int8/model.onnx": "04f3c5614460c0fa9243d95ecb7c67ca33e325fa8735a441ae03aa5c35e3ad86"
   },
   "passage_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
   "demo_passage_graph_sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452"

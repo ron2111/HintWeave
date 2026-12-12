@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="t">
+<title id="t">One conversation, four ways to build the query vector: the right passage ranks #618, #3, #2, #1</title>
+<rect x="0.5" y="0.5" width="959" height="399" rx="16" fill="#fff" stroke="#d0d7de"/>
+<text x="24" y="40" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328" text-anchor="start">One chat, four ways to build the query vector</text>
+<text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#59636e" text-anchor="start">A real MTRAG conversation, which no HintWeave model trained on. Ranks are exact, over all 183,408 passages.</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="1;1;0.3;0.3;1;1;1;1;1"/><rect x="24" y="88" width="270" height="52" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="36" y="110" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">why was the eastern roman empire called</text>
+<text x="36" y="127" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">the byzantine empire</text>
+</g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="1;1;0.3;0.3;1;1;1;1;1"/><rect x="44" y="150" width="270" height="86" rx="10" fill="#fff" stroke="#d0d7de" stroke-dasharray="4 3"/>
+<text x="56" y="172" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">Modern historians refer to the Byzantine</text>
+<text x="56" y="189" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">Empire as such to distinguish it from</text>
+<text x="56" y="206" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">ancient Rome. This name comes from</text>
+<text x="56" y="223" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">Byzantium, the original name of...</text>
+</g>
+<rect x="24" y="246" width="200" height="34" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="36" y="268" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0550ae" text-anchor="start">What was its religion?</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="1;1;0;0;0;0;1;1;1"/><text x="24" y="304" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8250df" text-anchor="start">&quot;its&quot; picks up: Byzantine, Constantinople</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="0;0;1;1;0;0;0;0;0"/><text x="24" y="304" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#cf222e" text-anchor="start">History ignored: &quot;its&quot; points nowhere</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="0;0;0;0;1;1;0;0;0"/><text x="24" y="304" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9a6700" text-anchor="start">Every word averaged: the question is diluted</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="1;1;0;0;0;0;1;1;1"/><text x="24" y="304" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8250df" text-anchor="start">&quot;its&quot; picks up: Byzantine, Constantinople</text></g>
+<rect x="334" y="260" width="270" height="46" rx="10" fill="#ddf4ff"><animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="260;260;92;92;148;148;204;204;260"/></rect>
+<rect x="334" y="92" width="270" height="46" rx="10" fill="none" stroke="#d0d7de"/>
+<text x="348" y="120" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Question alone</text>
+<rect x="542" y="104" width="48" height="22" rx="11" fill="#ffebe9"/>
+<text x="584" y="120" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#cf222e" text-anchor="end">#618</text>
+<rect x="334" y="148" width="270" height="46" rx="10" fill="none" stroke="#d0d7de"/>
+<text x="348" y="176" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Whole chat, averaged</text>
+<rect x="560" y="160" width="30" height="22" rx="11" fill="#fff8c5"/>
+<text x="584" y="176" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9a6700" text-anchor="end">#3</text>
+<rect x="334" y="204" width="270" height="46" rx="10" fill="none" stroke="#d0d7de"/>
+<text x="348" y="232" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">HintWeave pooling</text>
+<rect x="560" y="216" width="30" height="22" rx="11" fill="#fff8c5"/>
+<text x="584" y="232" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#9a6700" text-anchor="end">#2</text>
+<rect x="334" y="260" width="270" height="46" rx="10" fill="none" stroke="#d0d7de"/>
+<text x="348" y="288" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">HintWeave, trained (V21)</text>
+<rect x="560" y="272" width="30" height="22" rx="11" fill="#dafbe1"/>
+<text x="584" y="288" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="end">#1</text>
+<rect x="334" y="260" width="270" height="46" rx="10" fill="none" stroke="#0969da" stroke-width="2.5"><animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="260;260;92;92;148;148;204;204;260"/></rect>
+<text x="348" y="330" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">Ranks of the right passage for each method</text>
+<rect x="624" y="88" width="312" height="210" rx="10" fill="#fbfcfd" stroke="#d0d7de"/>
+<circle cx="833.7" cy="178.1" r="2.4" fill="#d8dee4"/>
+<circle cx="779.9" cy="193.1" r="2.4" fill="#d8dee4"/>
+<circle cx="749.4" cy="142.2" r="2.4" fill="#d8dee4"/>
+<circle cx="742.6" cy="139.8" r="2.4" fill="#d8dee4"/>
+<circle cx="812.9" cy="206.7" r="2.4" fill="#d8dee4"/>
+<circle cx="738.0" cy="130.6" r="2.4" fill="#d8dee4"/>
+<circle cx="812.4" cy="229.0" r="2.4" fill="#d8dee4"/>
+<circle cx="788.4" cy="202.3" r="2.4" fill="#d8dee4"/>
+<circle cx="797.1" cy="134.2" r="2.4" fill="#d8dee4"/>
+<circle cx="853.1" cy="167.4" r="2.4" fill="#d8dee4"/>
+<circle cx="841.2" cy="171.0" r="2.4" fill="#d8dee4"/>
+<circle cx="709.9" cy="163.8" r="2.4" fill="#d8dee4"/>
+<circle cx="723.4" cy="139.9" r="2.4" fill="#d8dee4"/>
+<circle cx="851.8" cy="219.0" r="2.4" fill="#d8dee4"/>
+<circle cx="818.2" cy="189.7" r="2.4" fill="#d8dee4"/>
+<circle cx="766.7" cy="115.9" r="2.4" fill="#d8dee4"/>
+<circle cx="750.3" cy="228.0" r="2.4" fill="#d8dee4"/>
+<circle cx="797.3" cy="203.9" r="2.4" fill="#d8dee4"/>
+<circle cx="868.5" cy="228.9" r="2.4" fill="#d8dee4"/>
+<circle cx="776.2" cy="222.3" r="2.4" fill="#d8dee4"/>
+<circle cx="685.8" cy="143.4" r="2.4" fill="#d8dee4"/>
+<circle cx="825.2" cy="230.7" r="2.4" fill="#d8dee4"/>
+<circle cx="848.6" cy="230.3" r="2.4" fill="#d8dee4"/>
+<circle cx="702.6" cy="151.1" r="2.4" fill="#d8dee4"/>
+<circle cx="756.6" cy="152.3" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="655.4" cy="252.1" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="640.0" cy="220.5" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="890.2" cy="196.4" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="848.7" cy="198.1" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="887.5" cy="200.3" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="846.4" cy="241.0" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="826.4" cy="189.5" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="808.3" cy="163.8" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="793.7" cy="202.3" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="653.7" cy="233.2" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="664.1" cy="185.2" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="664.8" cy="248.2" r="3.6" fill="#afb8c1" stroke="#fff" stroke-width="1.2"/>
+<circle cx="819.9" cy="162.9" r="11" fill="#1a7f37" opacity=".14"/>
+<circle cx="819.9" cy="162.9" r="6" fill="#1a7f37" stroke="#fff" stroke-width="1.5"/>
+<circle cx="781.1" cy="141.2" r="11" fill="#1a7f37" opacity=".14"/>
+<circle cx="781.1" cy="141.2" r="6" fill="#1a7f37" stroke="#fff" stroke-width="1.5"/>
+<circle cx="847.0" cy="187.0" r="11" fill="#1a7f37" opacity=".14"/>
+<circle cx="847.0" cy="187.0" r="6" fill="#1a7f37" stroke="#fff" stroke-width="1.5"/>
+<line x1="770.4" y1="205.6" x2="819.9" y2="162.9" stroke="#1a7f37" stroke-width="1.3" stroke-dasharray="3 3"><animate attributeName="x1" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="770.4;770.4;649.9;649.9;854.4;854.4;788.2;788.2;770.4"/><animate attributeName="y1" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="205.6;205.6;255.2;255.2;211.8;211.8;240.2;240.2;205.6"/></line>
+<circle cx="770.4" cy="205.6" r="8" fill="#0969da" stroke="#fff" stroke-width="2"><animate attributeName="cx" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="770.4;770.4;649.9;649.9;854.4;854.4;788.2;788.2;770.4"/><animate attributeName="cy" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="205.6;205.6;255.2;255.2;211.8;211.8;240.2;240.2;205.6"/></circle>
+<circle cx="636" cy="314" r="4.5" fill="#1a7f37"/>
+<text x="645" y="318" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">right passages</text>
+<circle cx="750" cy="314" r="4.5" fill="#afb8c1"/>
+<text x="759" y="318" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">other passages</text>
+<circle cx="864" cy="314" r="4.5" fill="#0969da"/>
+<text x="873" y="318" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="start">query</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="1;1;0;0;0;0;0;0;1"/><text x="624" y="352" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1a7f37" text-anchor="start">Right passage: #1 of 183,408</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="0;0;1;1;0;0;0;0;0"/><text x="624" y="352" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#cf222e" text-anchor="start">Right passage: #618 of 183,408</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="0;0;0;0;1;1;0;0;0"/><text x="624" y="352" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#9a6700" text-anchor="start">Right passage: #3 of 183,408</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.25;0.28;0.5;0.53;0.75;0.78;0.97;1" values="0;0;0;0;0;0;1;1;0"/><text x="624" y="352" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#9a6700" text-anchor="start">Right passage: #2 of 183,408</text></g>
+<text x="24" y="384" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#8c959f" text-anchor="start">Conversation and passages: MTRAG (IBM), Apache-2.0. Interactive version, with all three examples: docs/explainer.html, one file that runs offline.</text>
+</svg>

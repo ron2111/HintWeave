@@ -1,56 +1,109 @@
+<div align="center">
+
 # HintWeave
 
-**Conversational search for an existing MiniLM passage index.** Give the query encoder the conversation and the final question. It returns one 384-dimensional vector to search against your existing passage vectors.
+**Conversational retrieval for the vector index you already have.**
 
-[Model card and downloads](https://huggingface.co/rohan21s/hintweave) · [Evaluation report](reports/topiocqa-full-v20.json) · [Demo source](space/app.py) · [Contributing](CONTRIBUTING.md)
+HintWeave turns a whole conversation into one query vector, so follow-up questions like "how do I clear it?" find the right passage in your existing all-MiniLM-L6-v2 index. No re-indexing, no rewriting model, no GPU.
 
-**v0.1.0** · V20 conversational query encoder · FP32 and INT8 ONNX · 384 dimensions
+| **~10 ms** | **22.7M params** | **56.7% Recall@10** | **0** |
+|:---:|:---:|:---:|:---:|
+| per turn on a CPU | 91 MB, or 23 MB in int8 | on full TopiOCQA, 25.7M passages | passages to re-encode |
+
+[![Model on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20model-rohan21s%2Fhintweave-yellow?style=flat-square)](https://huggingface.co/rohan21s/hintweave)
+[![Release v0.2.0](https://img.shields.io/badge/release-v0.2.0%20(V21)-green?style=flat-square)](https://github.com/ron2111/hintweave/releases/tag/v0.2.0)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
+[![Rust](https://img.shields.io/badge/rust-library%20%2B%20CLI-orange?style=flat-square&logo=rust)](Cargo.toml)
+
+[How it works](#how-it-works) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Model details](#model-details) · [Model card](https://huggingface.co/rohan21s/hintweave)
+
+</div>
 
 ## Same question, different result
 
-> **Earlier turn** “The printer has a paper jam.”
-> **Question** “How do I clear it?”
+> **Earlier turn** "The printer has a paper jam."
+> **Question** "How do I clear it?"
 
 | Input to HintWeave | First passage retrieved | Cosine |
 |---|---|---:|
-| “How do I clear it?” | Clear stored browser data | 0.420 |
-| Earlier turn + question | Open the rear access door and remove the trapped sheet | 0.710 |
+| "How do I clear it?" | Clear stored browser data | 0.429 |
+| Earlier turn + question | Open the rear access door and remove the trapped sheet | **0.706** |
 
-These results were measured locally with the INT8 candidate and the demo’s five original help passages.
+The question alone has no subject, so it matches the wrong "clear". With the earlier turn, the same encoder lands on the printer passage. Measured with the v0.2.0 int8 model and the [demo's](space/app.py) five original help passages.
 
-## Full-collection evaluation
+## How it works
 
-On TopiOCQA, many follow-up questions rely on an earlier turn to identify the subject. Here is what happens when the same encoder searches the same 25.7 million passages with and without that history.
+Encode the chat history and the new question in one pass, then average only the question's tokens. The history shapes the vector through attention without drowning the question. A trained copy of the same small encoder learns this against your frozen passage vectors, so the index never changes.
 
-| What the query encoder reads | FP32 Recall@10 | INT8 Recall@10 |
-|---|---:|---:|
-| Final question alone | 8.00% | 7.76% |
-| Conversation and final question | **55.65%** | **55.49%** |
+<p align="center">
+  <a href="docs/explainer.html"><img alt="Animation of one real MTRAG conversation. The new question is 'What was its religion?'. Built from the question alone, the query vector ranks the right passage 618th; averaging the whole chat, 3rd; HintWeave's pooling, 2nd; the trained encoder, 1st." src="docs/assets/explainer-preview.svg" width="860"></a>
+</p>
 
-The evaluation covers all 2,514 official development turns. Recall@10 counts turns where the first publisher-labeled positive appears among the first ten results. Across three training seeds, the move from V17 to V20 improved full TopiOCQA Recall@10 by 1.27 percentage points on average and reduced held-out MTRAG Recall@10 by 0.35 points.
+The [interactive explainer](docs/explainer.html) walks through three real conversations: hover a token to see what it attends to. Open it from a clone; GitHub shows only the preview above.
 
-## Run on CPU
+## Benchmarks
 
-Run the library and CLI tests from a fresh clone. The examples use original fixtures and run without a model download.
+<p align="center">
+  <img alt="Full TopiOCQA leaderboard as ranked bars. Recall@10 and Recall@100: ConvSearch-R1 72.0 and 86.3, CHIQ-Fusion 61.6, AdaQR 61.3 and 79.9, ADACQR 58.4 and 75.0, QRACDR 57.1 and 75.8, HintWeave V21 56.7 and 81.2, HintWeave V21 int8 56.3 and 80.5, RETPO 49.6 and 68.7, ConvDR 43.5 and 61.1, LLM4CS 43.3, convANCE 43.0 and 71.0, question only 7.8 and 14.8." src="docs/assets/leaderboard.svg" width="900">
+</p>
+
+On full TopiOCQA (all 2,514 official development turns, 25.7M Wikipedia passages), HintWeave beats ConvDR, ChatGPT rewriting (LLM4CS) and a 7B rewriter (RETPO) with no language model in the loop. Its Recall@100 of 81.2 is second only to ConvSearch-R1, which runs a 3B model on every turn. Published systems search their own indexes (mostly ANCE, 125M parameters), so treat this as a reference, not a like-for-like race. Published numbers come from the ConvSearch-R1 (EMNLP 2025) and DiSCo (SIGIR 2025) papers; ConvDR and QRACDR as reported by their authors.
+
+**The history is what does it.** Same encoder, same 25.7M passages, with and without the conversation ([report](reports/topiocqa-full-v21.json)):
+
+| What the query encoder reads | FP32 Recall@10 | INT8 Recall@10 | FP32 Recall@100 |
+|---|---:|---:|---:|
+| Final question alone | 8.00% | 8.11% | 15.04% |
+| Conversation and final question | **56.68%** | **56.28%** | **81.19%** |
+
+**Held out.** On MTRAG, a benchmark HintWeave never trained on (777 tasks, four collections), it also beats a human-written rewrite of each question: Recall@10 .475 against .430.
+
+**What changed from v0.1.0.** V21 is V20's recipe trained for four epochs instead of three. Across three training seeds, full TopiOCQA Recall@10 rose by 1.39 points on average (+1.03, +1.59, +1.55), with MTRAG level (+0.03 on average).
+
+| Release | Experiment | FP32 Recall@10 | INT8 Recall@10 |
+|---|---|---:|---:|
+| **v0.2.0** | V21 | **56.68%** | **56.28%** |
+| v0.1.0 | V20 | 55.65% | 55.49% |
+
+## Quick start
+
+**Python, with the released model.** Python 3.11 or newer. The demo downloads the pinned release and ranks five passages:
 
 ```sh
-git clone https://github.com/ron2111/hintweave.git
-cd hintweave
-cargo test --locked
-cargo run --locked -- enrich examples/request.json checkpoints/weighted-recency.json
-```
-
-For learned retrieval, the [Python example](examples/query.py) runs the INT8 encoder with ONNX Runtime. The [demo](space/app.py) uses its normalized output to rank passages by dot product. Pair it with passage vectors from `sentence-transformers/all-MiniLM-L6-v2`.
-
-To rank the demo passages with Python, run these commands in the cloned repository using Python 3.11 or newer.
-
-```sh
+git clone https://github.com/ron2111/hintweave.git && cd hintweave
 python -m pip install -r space/requirements.txt
 (cd space && python -c 'from app import search; print(search("The printer has a paper jam.", "How do I clear it?")[1][0])')
 ```
 
+To encode your own conversation, [`examples/query.py`](examples/query.py) runs the int8 encoder with ONNX Runtime and prints the normalized 384-dimensional vector. Score it by dot product against passage vectors from `sentence-transformers/all-MiniLM-L6-v2`:
+
+```sh
+hf download rohan21s/hintweave --revision v0.2.0 --local-dir hintweave-model
+python examples/query.py hintweave-model "How do I clear it?" --history "The printer has a paper jam."
+```
+
+**Rust library and CLI.** No model download; the examples use original fixtures:
+
+```sh
+cargo test --locked
+cargo run --locked -- enrich examples/request.json checkpoints/weighted-recency.json
+```
+
 ## Model details
 
-The first public release uses V20, trained from MiniLM with seed 13. It reads up to 256 tokens, preserves the newest text on overflow, averages the question and special-token states, then normalizes the result. The training recipe uses TopiOCQA and MultiDoc2Dial with teacher scores over hard negatives. English conversational retrieval is the evaluated use case.
+| | |
+|---|---|
+| Release | v0.2.0, experiment V21, seed 13 |
+| Architecture | MiniLM-L6 query tower, 22.7M parameters, 384 dimensions |
+| Files | `model.safetensors` (91 MB), `onnx/fp32/model.onnx`, `onnx/int8/model.onnx` (23 MB), `tokenizer.json` |
+| Passage side | unchanged `sentence-transformers/all-MiniLM-L6-v2` vectors |
+| Input | history turns joined with `[SEP]`, then the question; up to 256 tokens, newest text kept on overflow |
+| Pooling | mean of the question and special-token states, L2-normalized |
+| Training | TopiOCQA and MultiDoc2Dial with a cross-encoder teacher over hard negatives, 4 epochs, against frozen passage vectors |
+| Evaluated use | English conversational retrieval |
 
-For a reproducible deployment, pin the release revision and choose one export. The FP32 and INT8 ONNX files implement the same query interface. The model card includes data notices and the release manifest records file hashes.
+For a reproducible deployment, pin the release tag and pick one export; the FP32 and INT8 graphs implement the same interface. [`release.json`](release.json) records every file's SHA-256, and the [model card](https://huggingface.co/rohan21s/hintweave) lists data sources and their terms.
+
+## Status and license
+
+A research release: the evaluated numbers above are what it promises. Code is [Apache-2.0](LICENSE); the model card lists each dataset's own terms. Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
