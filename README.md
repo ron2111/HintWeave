@@ -15,7 +15,7 @@ HintWeave turns a whole conversation into one query vector, so follow-up questio
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-library%20%2B%20CLI-orange?style=flat-square&logo=rust)](Cargo.toml)
 
-[How it works](#how-it-works) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Model details](#model-details) · [Model card](https://huggingface.co/rohan21s/hintweave)
+[Try the live demo](https://huggingface.co/spaces/rohan21s/hintweave) · [How it works](#how-it-works) · [Benchmarks](#benchmarks) · [Quick start](#quick-start) · [Model details](#model-details) · [Model card](https://huggingface.co/rohan21s/hintweave)
 
 </div>
 

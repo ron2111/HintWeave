@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HintWeave · Conversational search</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#182e2a;font:16px/1.5 Inter,system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:clamp(18px,4vw,54px)}header{border-bottom:1px solid #c8d1cc;margin-bottom:24px}
+h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.055em;line-height:1.05;margin:0 0 12px}
+p{max-width:74ch}a{color:#23594d}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label,summary,h2{font-weight:650}textarea,input,select,button{font:inherit}textarea,input,select{display:block;width:100%;margin:6px 0 15px;border:1px solid #9aaea3;border-radius:6px;padding:10px;background:white;color:#142820}
+textarea{resize:vertical}details{margin:4px 0 18px}summary{cursor:pointer}button{background:#155c49;color:white;border:0;padding:11px 21px;border-radius:6px;cursor:pointer}button:disabled{opacity:.65}
+article{background:white;border:1px solid #d5ded7;padding:0 18px;border-radius:8px}h2{font-size:18px}ol{padding-left:22px}li{margin:12px 0}small{display:block;color:#4d6157}footer{margin-top:20px}#status{min-height:1.5em}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:8px}}
+</style></head>
+<body><main><header><h1>HintWeave</h1><p>How does conversation history change a search? Compare the same final question over the same passages, with and without the earlier turns.</p></header>
+<form id="search"><label>Try an example<select id="example"><option>Printer paper jam</option><option>Browser cache</option><option>Library renewal</option></select></label>
+<div class="grid"><label>Earlier turns · one per line<textarea rows="3" id="history" maxlength="12000">The printer has a paper jam.</textarea></label>
+<label>Final question<input id="question" maxlength="12000" required value="How do I clear it?"></label></div>
+<details><summary>Edit the passages to search</summary><label>One passage per line, up to 20<textarea rows="6" id="collection" maxlength="12000"></textarea></label></details>
+<button id="run" disabled>Compare rankings</button><p><small>Runs on your device. The first search downloads the 23 MB query model. New passages also need the 90 MB passage model.</small></p></form>
+<p id="status" role="status">Loading demo…</p>
+<div class="grid"><article><h2>Final question alone</h2><ol id="alone"></ol></article><article><h2>With conversation history</h2><ol id="context"></ol></article></div>
+<footer><a href="https://huggingface.co/rohan21s/hintweave" target="_blank" rel="noopener">Model card and evaluation</a></footer></main>
+<script type="module" src="./demo.js"></script></body></html>

@@ -1,0 +1,42 @@
+name: Publish retrieval demo
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hintweave-space
+  cancel-in-progress: false
+
+jobs:
+  publish-space:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Assemble demo for the published model
+        run: |
+          cp release.json space/release.json
+          cp examples/query.py space/query.py
+          python -m pip install -r space/requirements.txt
+          python space/build_collection.py
+      - name: Publish on Hugging Face Spaces
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          from huggingface_hub import HfApi, hf_hub_download
+          release = json.load(open("release.json"))
+          published = hf_hub_download(release["model_id"], "release.json")
+          assert json.load(open(published)) == release, "The demo must match the current Hub release"
+          api = HfApi()
+          api.create_repo(release["space_id"], repo_type="space", space_sdk="static", exist_ok=True)
+          api.upload_folder(repo_id=release["space_id"], repo_type="space", folder_path="space",
+                            allow_patterns=["README.md", "index.html", "demo.js", "collection.json", "release.json"],
+                            commit_message="Publish retrieval demo for " + release["version"])
+          PY

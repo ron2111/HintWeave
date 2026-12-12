@@ -1,6 +1,7 @@
 ---
 license: apache-2.0
 base_model: sentence-transformers/all-MiniLM-L6-v2
+base_model_relation: finetune
 language: [en]
 library_name: onnx
 pipeline_tag: sentence-similarity
@@ -15,6 +16,10 @@ tags: [conversational-retrieval, conversational-search, query-encoder, onnx]
 | per turn on a CPU | 91 MB, or 23 MB in int8 | on full TopiOCQA, 25.7M passages | passages to re-encode |
 
 Version **v0.2.0** is experiment V21, seed 13. Code, examples and the interactive explainer: [github.com/ron2111/hintweave](https://github.com/ron2111/hintweave).
+
+**[Try HintWeave in your browser](https://huggingface.co/spaces/rohan21s/hintweave)** · [Versioned example code](https://github.com/ron2111/hintweave/blob/v0.2.0/examples/query.py)
+
+Ask “How do I clear it?” over the five example passages. The question alone ranks browser data first. Add “The printer has a paper jam.” and the printer passage moves to first place. Replace the passages with your own to test whether the same behavior holds for your collection.
 
 ![Full TopiOCQA leaderboard: HintWeave V21 56.7 Recall@10 and 81.2 Recall@100, ahead of RETPO, ConvDR, LLM4CS and convANCE](https://raw.githubusercontent.com/ron2111/hintweave/v0.2.0/docs/assets/leaderboard.svg)
 
@@ -31,18 +36,32 @@ Full TopiOCQA, all 2,514 official development turns searched against 25.7M Wikip
 - On MTRAG, never used in training (777 tasks), Recall@10 .475 against .430 for a human-written rewrite of each question.
 - Against v0.1.0 (V20), three training seeds gain 1.39 Recall@10 points on average on full TopiOCQA, with MTRAG level (+0.03).
 
+Recall@10 measures the share of turns where a labeled passage appears in the first ten results. With conversation history, FP32 Recall@10 was 58.05% on first turns (205), 56.10% on topic switches (672), and 53.17% on returns to an old topic (126). These are selected slices of the development set. [Versioned evaluation report](https://github.com/ron2111/hintweave/blob/v0.2.0/reports/topiocqa-full-v21.json)
+
 ## Usage
 
 The ONNX exports return token states. Pool the question's tokens and normalize, as the [CPU example](https://github.com/ron2111/hintweave/blob/v0.2.0/examples/query.py) does:
 
 ```sh
-hf download rohan21s/hintweave --revision v0.2.0 --local-dir hintweave-model
+git clone --depth 1 --branch v0.2.0 https://github.com/ron2111/hintweave.git
+cd hintweave
+python -m pip install huggingface_hub onnxruntime tokenizers numpy
+hf download rohan21s/hintweave tokenizer.json onnx/int8/model.onnx --revision v0.2.0 --local-dir hintweave-model
 python examples/query.py hintweave-model "How do I clear it?" --history "The printer has a paper jam."
 ```
 
 1. Join the history turns with ` [SEP] `, then append the question. Use up to 256 tokens and keep the newest text on overflow.
 2. Average the hidden states of the question's tokens and the special tokens, then L2-normalize.
 3. Score by dot product against passage vectors from `sentence-transformers/all-MiniLM-L6-v2`.
+
+The command prints one unit-length vector of 384 floats. Use the Space above to see ranked passages directly.
+
+## Compatibility and limitations
+
+- Build the passage index with the original all-MiniLM-L6-v2 encoder, mean pooling and L2 normalization. Matching vector dimensions alone does not establish compatibility.
+- The tokenizer keeps the newest text within a 256-token window. An early turn that identifies the subject can fall outside the window.
+- Both rankings in the Space use cosine scores for ordering candidates within a search. A score is not a probability that the passage answers the question.
+- Evaluation covers English conversations. Measure retrieval quality on representative follow-ups and topic changes before using the encoder with a new collection.
 
 ## Files
 
@@ -67,3 +86,7 @@ The query tower starts from MiniLM-L6 and trains against frozen passage vectors 
 - MTRAG provided held-out evaluation data. [IBM MTRAG, Apache-2.0](https://github.com/IBM/mt-rag-benchmark)
 
 The release contains query weights and runtime assets. Source passages, labels, and the training pipeline remain with their respective projects or in the research workspace.
+
+## Citing this release
+
+For reproducible comparisons, cite [HintWeave v0.2.0 (V21, seed 13)](https://github.com/ron2111/hintweave/releases/tag/v0.2.0) and specify FP32 or INT8, the passage encoder, and the collection searched.
