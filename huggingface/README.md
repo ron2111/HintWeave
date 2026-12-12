@@ -15,11 +15,22 @@ tags: [conversational-retrieval, conversational-search, query-encoder, onnx]
 |:---:|:---:|:---:|:---:|
 | per turn on a CPU | 91 MB, or 23 MB in int8 | on full TopiOCQA, 25.7M passages | passages to re-encode |
 
-Version **v0.2.0** is experiment V21, seed 13. Code, examples and the interactive explainer: [github.com/ron2111/hintweave](https://github.com/ron2111/hintweave).
+## Try a follow-up question
 
-**[Try HintWeave in your browser](https://huggingface.co/spaces/rohan21s/hintweave)** · [Versioned example code](https://github.com/ron2111/hintweave/blob/v0.2.0/examples/query.py)
+What does “it” refer to in **“How do I clear it?”** The v0.2.0 INT8 encoder (V21, seed 13) gives these top matches over the same five help passages.
 
-Ask “How do I clear it?” over the five example passages. The question alone ranks browser data first. Add “The printer has a paper jam.” and the printer passage moves to first place. Replace the passages with your own to test whether the same behavior holds for your collection.
+| Earlier turn | First passage retrieved | Cosine |
+|---|---|---:|
+| None | Browser cache — clear stored website data | 0.429 |
+| “The printer has a paper jam.” | Printer paper jam — remove the trapped sheet | 0.706 |
+
+[Run this example or enter your own passages](https://huggingface.co/spaces/rohan21s/hintweave)
+
+## How history changes the ranking
+
+[![Animated walkthrough of the question “What was its religion?” showing the labeled passage moving from rank 618 with the question alone to rank 1 with the trained encoder.](https://raw.githubusercontent.com/ron2111/hintweave/v0.2.0/docs/assets/explainer-preview.svg)](https://rohan21s-hintweave.static.hf.space/explainer.html)
+
+[Explore three conversations and inspect token attention](https://rohan21s-hintweave.static.hf.space/explainer.html)
 
 ![Full TopiOCQA leaderboard: HintWeave V21 56.7 Recall@10 and 81.2 Recall@100, ahead of RETPO, ConvDR, LLM4CS and convANCE](https://raw.githubusercontent.com/ron2111/hintweave/v0.2.0/docs/assets/leaderboard.svg)
 

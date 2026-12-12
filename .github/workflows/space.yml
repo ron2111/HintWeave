@@ -20,6 +20,7 @@ jobs:
           python-version: '3.11'
       - name: Assemble demo for the published model
         run: |
+          cp docs/explainer.html space/explainer.html
           cp release.json space/release.json
           cp examples/query.py space/query.py
           python -m pip install -r space/requirements.txt
@@ -37,6 +38,6 @@ jobs:
           api = HfApi()
           api.create_repo(release["space_id"], repo_type="space", space_sdk="static", exist_ok=True)
           api.upload_folder(repo_id=release["space_id"], repo_type="space", folder_path="space",
-                            allow_patterns=["README.md", "index.html", "demo.js", "collection.json", "release.json"],
+                            allow_patterns=["README.md", "index.html", "explainer.html", "demo.js", "collection.json", "release.json"],
                             commit_message="Publish retrieval demo for " + release["version"])
           PY
