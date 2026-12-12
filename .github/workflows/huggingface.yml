@@ -1,0 +1,60 @@
+name: Publish to Hugging Face
+
+# A published release uploads its model files to the Hub and tags the same version there.
+# Attach model.safetensors, config.json, tokenizer.json, model-fp32.onnx and model-int8.onnx to the release;
+# release.json in the tagged commit must name the version and every file's SHA-256.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to publish, for example v0.2.0
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Download the release files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dl
+          mkdir -p bundle/onnx/fp32 bundle/onnx/int8
+          mv dl/model.safetensors dl/config.json dl/tokenizer.json bundle/
+          mv dl/model-fp32.onnx bundle/onnx/fp32/model.onnx
+          mv dl/model-int8.onnx bundle/onnx/int8/model.onnx
+          cp huggingface/README.md LICENSE release.json bundle/
+
+      - name: Check the version and digests
+        run: |
+          python3 - <<'EOF'
+          import hashlib, json, os
+          release = json.load(open("release.json"))
+          tag = os.environ["TAG"]
+          assert release["version"] == tag, f"release.json says {release['version']}, the tag is {tag}"
+          for path, digest in release["files"].items():
+              got = hashlib.sha256(open(f"bundle/{path}", "rb").read()).hexdigest()
+              assert got == digest, f"{path} has SHA-256 {got}, release.json expects {digest}"
+          EOF
+          cd bundle && find . -type f ! -name SHA256SUMS | sed 's|^\./||' | sort | xargs sha256sum > SHA256SUMS
+
+      - name: Upload and tag on the Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          [ -n "$HF_TOKEN" ] || { echo "::error::Add a Hugging Face write token as the HF_TOKEN repository secret"; exit 1; }
+          pip install --quiet huggingface_hub==1.22.0
+          repo=$(python3 -c 'import json; print(json.load(open("release.json"))["model_id"])')
+          hf upload "$repo" bundle . --commit-message "Release $TAG"
+          hf repos tag create "$repo" "$TAG" -m "HintWeave $TAG"
