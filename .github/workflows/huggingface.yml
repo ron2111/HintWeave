@@ -54,6 +54,7 @@ jobs:
         run: |
           [ -n "$HF_TOKEN" ] || { echo "::error::Add a Hugging Face write token as the HF_TOKEN repository secret"; exit 1; }
           pip install --quiet huggingface_hub==1.22.0
+          hf auth whoami
           repo=$(python3 -c 'import json; print(json.load(open("release.json"))["model_id"])')
           hf upload "$repo" bundle . --commit-message "Release $TAG"
           hf repos tag create "$repo" "$TAG" -m "HintWeave $TAG"
